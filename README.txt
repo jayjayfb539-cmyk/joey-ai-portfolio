@@ -1,4 +1,4 @@
-JOEY CARDENAS — AI PORTFOLIO WEBSITE
+SO CAL CONSULTANTS — AI PORTFOLIO WEBSITE
 
 Files:
 - index.html: complete one-page portfolio website.
